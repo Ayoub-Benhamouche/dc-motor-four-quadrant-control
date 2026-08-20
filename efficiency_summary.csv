@@ -1,0 +1,4 @@
+Chopper,Vin,D,Vout,f_kHz,Efficiency_pct
+buck,24,0.5,12.0,10.0,96.0
+boost,12,0.6,30.0,10.0,93.0
+buckboost,15,0.4,-10.0,10.0,91.0
